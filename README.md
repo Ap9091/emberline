@@ -1,5 +1,7 @@
 <img src="app/static/logo.svg" width="84" alt="Emberline logo">
 
+Veritas AI Hackathon Top 10 Finalist.
+
 # Emberline: a wildfire copilot for California.
 
 **Track:** Climate · **Team:** Aryan Thakrar, Sneh Patel, Anirudhan Illayaraja · **Live demo:** [emberline-site-lyart.vercel.app](https://emberline-site-lyart.vercel.app) (press "Start the demo", it takes 2 minutes) · **Video:** [youtu.be/a1xDM7S3XyE](https://youtu.be/a1xDM7S3XyE)
