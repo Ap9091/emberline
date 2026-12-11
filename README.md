@@ -1,6 +1,6 @@
 <img src="app/static/logo.svg" width="84" alt="Emberline logo">
 
-Veritas AI Hackathon Top 10 Finalist.
+Veritas AI Hackathon: Top 6 out of 1600 teams.
 
 # Emberline: a wildfire copilot for California.
 
